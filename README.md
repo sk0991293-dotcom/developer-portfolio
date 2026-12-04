@@ -1,31 +1,32 @@
-
 # Sumit Kumar — Developer Portfolio
 
-> B.Tech CSE Student | K.R. Mangalam University
+> B.Tech CSE Student | K.R. Mangalam University, Gurugram | Batch 2024-28
 
 ---
 
 ## Repository Index
 
 | Repository | Description | Tech Stack | Status |
-|---|---|---|---|
+|------------|-------------|------------|--------|
 | [cse103-lab-LAB3](https://github.com/sk0991293-dotcom/cse103-lab-LAB3) | CSE103 lab — Git, APIs, Shell scripting | Git, Python, Bash | Active |
-| [developer-portfolio](https://github.com/sk0991293-dotcom/developer-portfolio) | Personal developer portfolio | Markdown | Active |
+| [developer-portfolio](https://github.com/sk0991293-dotcom/developer-portfolio) | This portfolio index | Markdown | Active |
 
 ---
 
 ## Current Skills
 
-- Python — Learning
-- Linux / Bash — Learning
-- Git / GitHub — Learning
+Python [█████░░░░░] 50%
+
+Linux / Bash [████░░░░░░] 40%
+
+Git / GitHub [█████░░░░░] 50%
 
 ---
 
 ## Learning Roadmap
 
-Currently building programming fundamentals and learning software development through academic labs and projects.
+See [LEARNING_ROADMAP.md](./LEARNING_ROADMAP.md) for my full 6-semester plan.
 
 ## Progress Tracker
 
-Working on practical coding assignments and GitHub projects as part of my B.Tech CSE journey.
+See [PROGRESS.md](./PROGRESS.md) for coding platform progress.
