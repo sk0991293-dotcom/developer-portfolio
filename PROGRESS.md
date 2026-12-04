@@ -13,7 +13,7 @@
 
 - Skill test taken : Python (Basic)
 
-- Certificate : [ Pending]
+- Certificate : https://www.hackerrank.com/certificates/iframe/9b34e2d1f925
 
 ## LeetCode
 
